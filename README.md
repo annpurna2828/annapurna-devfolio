@@ -3,7 +3,9 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-annapurna--devfolio-e8c547?style=for-the-badge&labelColor=0b1020)](https://annpurna2828.github.io/annapurna-devfolio/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-7dd3c0?style=for-the-badge&labelColor=0b1020)](LICENSE)
 
-Personal portfolio for **Annpurna Kumari** — a calm, premium landing page showcasing featured projects, skills, and contact info.
+Personal portfolio for **Annpurna Kumari** — a full marketing-style site with a typed hero, light/dark theme, services, filtered project cards, skill bars, a principles carousel, contact form, and a printable CV.
+
+Inspired by modern multi-section portfolios (hero + about + services + work + contact), with an original dark gold/teal identity.
 
 ## Live Demo
 
@@ -11,13 +13,16 @@ Personal portfolio for **Annpurna Kumari** — a calm, premium landing page show
 
 ## Features
 
-- Hero section with banner background and clear tagline
-- Smooth-scroll navigation (Work, Skills, About, Contact)
-- Featured projects grid linking to live demos and GitHub repos
-- Skills showcase and professional about section
-- Contact links (email + GitHub)
-- Fully responsive, mobile-friendly layout
-- Zero dependencies — single HTML file
+- Sticky navigation with active-section highlighting and mobile menu
+- Light / dark theme (saved in `localStorage`)
+- Typed rotating roles in the hero
+- Decorative geometry, role chips, and a wave divider
+- About section with animated counters
+- Services cards and filterable featured projects
+- Skill bars, auto-playing principles carousel
+- Contact form that opens a prefilled `mailto:`
+- Printable CV at [`resume.html`](resume.html)
+- Fully responsive, zero build step
 
 ## Tech
 

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annpurna Kumari — CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink: #1b2437; --teal: #1f7a6e; --muted: #5b6478; --line: #e6e1d6; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'DM Sans', sans-serif; color: var(--ink); background: #f7f4ee; line-height: 1.55; }
+    .wrap { width: min(820px, calc(100% - 2rem)); margin: 2rem auto 4rem; background: #fff; padding: 2.4rem; border-radius: 18px; box-shadow: 0 12px 40px rgba(0,0,0,.06); }
+    .top { display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start; border-bottom: 2px solid var(--teal); padding-bottom: 1rem; margin-bottom: 1.4rem; }
+    h1 { font-family: 'Fraunces', serif; font-size: 2.1rem; }
+    .role { color: var(--teal); font-weight: 700; }
+    .meta { color: var(--muted); font-size: 0.92rem; text-align: right; }
+    .meta a { color: var(--teal); text-decoration: none; }
+    h2 { font-family: 'Fraunces', serif; font-size: 1.15rem; color: var(--teal); margin: 1.3rem 0 0.5rem; }
+    p, li { color: #2c3448; }
+    ul { padding-left: 1.1rem; }
+    li { margin: 0.25rem 0; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem 1.2rem; }
+    .actions { display: flex; gap: 0.6rem; margin-bottom: 1rem; }
+    .btn { display: inline-block; padding: 0.65rem 1.1rem; border-radius: 999px; background: var(--teal); color: #fff; text-decoration: none; font-weight: 700; border: 0; cursor: pointer; font: inherit; }
+    .btn.ghost { background: transparent; color: var(--teal); border: 1.5px solid var(--teal); }
+    @media print {
+      body { background: #fff; }
+      .actions { display: none; }
+      .wrap { box-shadow: none; margin: 0; width: 100%; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="actions">
+      <button class="btn" onclick="window.print()">Print / Save PDF</button>
+      <a class="btn ghost" href="index.html">Back to portfolio</a>
+    </div>
+    <header class="top">
+      <div>
+        <h1>Annpurna Kumari</h1>
+        <p class="role">Frontend Developer</p>
+      </div>
+      <p class="meta">
+        <a href="mailto:annpurnakumari2828@gmail.com">annpurnakumari2828@gmail.com</a><br>
+        <a href="https://github.com/annpurna2828">github.com/annpurna2828</a><br>
+        <a href="https://annpurna2828.github.io/annapurna-devfolio/">annapurna-devfolio</a>
+      </p>
+    </header>
+
+    <h2>Summary</h2>
+    <p>Frontend developer focused on calm, useful interfaces. I ship browser-first products with TypeScript, React, and Python — with attention to accessibility, local persistence, and clear visual systems.</p>
+
+    <h2>Selected projects</h2>
+    <ul>
+      <li><strong>Orbit Kanban</strong> — drag-and-drop task board with priorities and keyboard shortcuts.</li>
+      <li><strong>Lumen Journal</strong> — markdown notes with search and live preview.</li>
+      <li><strong>Chroma Studio</strong> — palette generator with WCAG contrast checks and CSS export.</li>
+      <li><strong>Pulse Habits</strong> — weekly habit tracker with streaks and stats.</li>
+      <li><strong>Annapurna Devfolio</strong> — this portfolio: themed UI, typed hero, contact flow, and live demos.</li>
+    </ul>
+
+    <h2>Skills</h2>
+    <div class="grid">
+      <p>HTML5, CSS3, JavaScript</p>
+      <p>TypeScript, React</p>
+      <p>Python</p>
+      <p>UI design & accessibility</p>
+      <p>GitHub Pages / Git</p>
+      <p>Responsive layout</p>
+    </div>
+
+    <h2>Approach</h2>
+    <ul>
+      <li>Prototype in the browser so design and implementation stay aligned.</li>
+      <li>Treat contrast, focus, and keyboard use as part of the first version.</li>
+      <li>Prefer local-first tools when they help people start without an account.</li>
+    </ul>
+  </div>
+</body>
+</html>
