@@ -21,7 +21,7 @@ Inspired by modern multi-section portfolios (hero + about + services + work + co
 - Services cards and filterable featured projects
 - Skill bars, auto-playing principles carousel
 - Contact form that opens a prefilled `mailto:`
-- Downloadable CV: [`Annpurna_resume.pdf`](Annpurna_resume.pdf)
+- Downloadable CV: [`Annpurna_resume.pdf`](Annpurna_resume.pdf) / [`Annpurna_main_resume.pdf`](Annpurna_main_resume.pdf)
 - Fully responsive, zero build step
 
 ## Tech
