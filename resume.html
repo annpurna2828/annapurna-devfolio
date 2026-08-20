@@ -17,10 +17,15 @@
     .role { color: var(--teal); font-weight: 700; }
     .meta { color: var(--muted); font-size: 0.92rem; text-align: right; }
     .meta a { color: var(--teal); text-decoration: none; }
-    h2 { font-family: 'Fraunces', serif; font-size: 1.15rem; color: var(--teal); margin: 1.3rem 0 0.5rem; }
+    h2 { font-family: 'Fraunces', serif; font-size: 1.15rem; color: var(--ink); margin: 1.5rem 0 0.7rem; border-bottom: 1.5px solid var(--ink); padding-bottom: 0.25rem; }
     p, li { color: #2c3448; }
-    ul { padding-left: 1.1rem; }
-    li { margin: 0.25rem 0; }
+    ul { padding-left: 1.15rem; }
+    li { margin: 0.22rem 0; }
+    .proj { margin-bottom: 1.05rem; }
+    .proj-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 0.25rem; }
+    .proj-head h3 { font-size: 1.02rem; font-family: 'DM Sans', sans-serif; font-weight: 700; }
+    .proj-links { white-space: nowrap; font-size: 0.9rem; font-weight: 700; }
+    .proj-links a { color: #1a5fd1; text-decoration: underline; margin-left: 0.7rem; }
     .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem 1.2rem; }
     .actions { display: flex; gap: 0.6rem; margin-bottom: 1rem; }
     .btn { display: inline-block; padding: 0.65rem 1.1rem; border-radius: 999px; background: var(--teal); color: #fff; text-decoration: none; font-weight: 700; border: 0; cursor: pointer; font: inherit; }
@@ -53,14 +58,72 @@
     <h2>Summary</h2>
     <p>Frontend developer focused on calm, useful interfaces. I ship browser-first products with TypeScript, React, and Python — with attention to accessibility, local persistence, and clear visual systems.</p>
 
-    <h2>Selected projects</h2>
-    <ul>
-      <li><strong>Orbit Kanban</strong> — drag-and-drop task board with priorities and keyboard shortcuts.</li>
-      <li><strong>Lumen Journal</strong> — markdown notes with search and live preview.</li>
-      <li><strong>Chroma Studio</strong> — palette generator with WCAG contrast checks and CSS export.</li>
-      <li><strong>Pulse Habits</strong> — weekly habit tracker with streaks and stats.</li>
-      <li><strong>Annapurna Devfolio</strong> — this portfolio: themed UI, typed hero, contact flow, and live demos.</li>
-    </ul>
+    <h2>Projects</h2>
+
+    <article class="proj">
+      <div class="proj-head">
+        <h3>Annapurna Devfolio — Personal Portfolio</h3>
+        <p class="proj-links"><a href="https://annpurna2828.github.io/annapurna-devfolio/">Live</a><a href="https://github.com/annpurna2828/annapurna-devfolio">Link</a></p>
+      </div>
+      <ul>
+        <li>Built a responsive <strong>HTML, CSS, and JavaScript</strong> portfolio with typed hero roles, light/dark theme, services, filtered project cards, skill bars, and a contact flow</li>
+        <li>Implemented a particle field, cursor spotlight, and scroll-reveal motion while keeping the site <strong>zero-build</strong> and deployable on GitHub Pages</li>
+        <li>Added a printable CV and mailto contact form so recruiters can review work and reach out without a backend</li>
+        <li>Shipped as the public homepage for <strong>5 live product demos</strong>, with pinned GitHub repos and a profile README linking to each app</li>
+      </ul>
+    </article>
+
+    <article class="proj">
+      <div class="proj-head">
+        <h3>Orbit Kanban — Drag-and-Drop Task Board</h3>
+        <p class="proj-links"><a href="https://annpurna2828.github.io/orbit-kanban/">Live</a><a href="https://github.com/annpurna2828/orbit-kanban">Link</a></p>
+      </div>
+      <ul>
+        <li>Developed a <strong>4-column kanban board</strong> (Backlog, In Progress, Review, Done) using the native HTML Drag and Drop API and vanilla JavaScript</li>
+        <li>Added create/edit/delete cards, <strong>High / Medium / Low</strong> priority tags, and keyboard shortcuts (<strong>N</strong> to create, <strong>Esc</strong> to close) for faster task management</li>
+        <li>Persisted board state in <strong>localStorage</strong>, eliminating login or a server while keeping data available across reloads</li>
+        <li>Designed a glassmorphism UI with staggered card animations and empty-column drop targets to make workflow status immediately scannable</li>
+      </ul>
+    </article>
+
+    <article class="proj">
+      <div class="proj-head">
+        <h3>Lumen Journal — Markdown Notes with Live Preview</h3>
+        <p class="proj-links"><a href="https://annpurna2828.github.io/lumen-journal/">Live</a><a href="https://github.com/annpurna2828/lumen-journal">Link</a></p>
+      </div>
+      <ul>
+        <li>Built a split-pane markdown editor with sidebar search, create/rename/delete, and a custom parser for headings, lists, code, links, and quotes</li>
+        <li>Rendered a <strong>live preview</strong> as the user types so notes stay readable without a build step or third-party editor</li>
+        <li>Stored all notes locally in the browser, enabling <strong>100% offline use</strong> after the first load</li>
+        <li>Delivered a mobile layout with preview toggle so the same journal works on small screens without losing the writing flow</li>
+      </ul>
+    </article>
+
+    <article class="proj">
+      <div class="proj-head">
+        <h3>Chroma Studio — Palette Generator &amp; WCAG Checker</h3>
+        <p class="proj-links"><a href="https://annpurna2828.github.io/chroma-studio/">Live</a><a href="https://github.com/annpurna2828/chroma-studio">Link</a></p>
+      </div>
+      <ul>
+        <li>Created a 5-color palette studio with generate, shuffle-unlocked, lock, copy-hex, and native color-picker editing</li>
+        <li>Implemented <strong>WCAG contrast ratios</strong> with <strong>AA (4.5:1)</strong> and <strong>AAA (7:1)</strong> pass/fail badges on top color pairs</li>
+        <li>Exported palettes as <strong>CSS custom properties</strong> so designers can drop tokens into a codebase in one copy</li>
+        <li>Drove the page background from the active palette so contrast and harmony can be judged in a full-screen, graphical context</li>
+      </ul>
+    </article>
+
+    <article class="proj">
+      <div class="proj-head">
+        <h3>Pulse Habits — Weekly Habit Tracker</h3>
+        <p class="proj-links"><a href="https://annpurna2828.github.io/pulse-habits/">Live</a><a href="https://github.com/annpurna2828/pulse-habits">Link</a></p>
+      </div>
+      <ul>
+        <li>Designed a habit tracker with a <strong>7-day week grid</strong>, per-day toggles, streak counters, and summary stats (habits, done today, best streak)</li>
+        <li>Calculated rolling streaks from completion history so progress is visible without a database or account</li>
+        <li>Persisted habits in <strong>localStorage</strong> and seeded realistic sample data so first-time visitors can use the product immediately</li>
+        <li>Added completion motion (pulse rings, check-in burst) to reinforce daily check-ins while remaining fully client-side</li>
+      </ul>
+    </article>
 
     <h2>Skills</h2>
     <div class="grid">
