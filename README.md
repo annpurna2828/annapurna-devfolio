@@ -3,7 +3,7 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-annapurna--devfolio-e8c547?style=for-the-badge&labelColor=0b1020)](https://annpurna2828.github.io/annapurna-devfolio/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-7dd3c0?style=for-the-badge&labelColor=0b1020)](LICENSE)
 
-Personal portfolio for **Annpurna Kumari** — a full marketing-style site with a typed hero, light/dark theme, services, filtered project cards, skill bars, a principles carousel, contact form, and a printable CV.
+Personal portfolio for **Annpurna Kumari** — a long-scrolling glassmorphism site with education, internship, achievements, detailed projects, skills, and a downloadable CV.
 
 Inspired by modern multi-section portfolios (hero + about + services + work + contact), with an original dark gold/teal identity.
 
