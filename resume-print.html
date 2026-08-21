@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Annpurna Kumari — Resume</title>
+  <style>
+    @page { size: A4; margin: 0.42in 0.5in; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Calibri, "Segoe UI", Arial, sans-serif;
+      color: #1a1a1a;
+      font-size: 10.4pt;
+      line-height: 1.28;
+    }
+    h1 {
+      font-size: 20pt;
+      letter-spacing: 0.4px;
+      text-align: center;
+      font-weight: 700;
+    }
+    .contact {
+      text-align: center;
+      font-size: 9.6pt;
+      margin: 4px 0 8px;
+    }
+    .contact a { color: #1a1a1a; text-decoration: none; }
+    h2 {
+      font-size: 11.2pt;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      border-bottom: 1.4px solid #1a1a1a;
+      margin: 8px 0 4px;
+      padding-bottom: 1px;
+    }
+    .row { display: flex; justify-content: space-between; gap: 12px; }
+    .muted { color: #222; }
+    ul { padding-left: 16px; margin: 2px 0 5px; }
+    li { margin: 1.5px 0; }
+    .proj-head { display: flex; justify-content: space-between; gap: 10px; font-weight: 700; }
+    .proj-head a { color: #1a1a1a; }
+    .skills p { margin: 1.5px 0; }
+    .skills strong { font-weight: 700; }
+  </style>
+</head>
+<body>
+  <h1>Annpurna Kumari</h1>
+  <p class="contact">
+    +91 9572322828 &nbsp;|&nbsp;
+    <a href="mailto:Annpurnakumari2828@gmail.com">Annpurnakumari2828@gmail.com</a> &nbsp;|&nbsp;
+    <a href="https://github.com/annpurna2828">github.com/annpurna2828</a> &nbsp;|&nbsp;
+    <a href="https://annpurna2828.github.io/annapurna-devfolio/">Portfolio</a>
+  </p>
+
+  <h2>Education</h2>
+  <div class="row">
+    <p><strong>Indian Institute of Information Technology, Jabalpur</strong></p>
+    <p>2021 – 2025</p>
+  </div>
+  <div class="row">
+    <p>B.Tech in Computer Science &amp; Engineering</p>
+    <p>8.67/10 CGPA</p>
+  </div>
+
+  <h2>Work Experience</h2>
+  <div class="row">
+    <p><strong>Software Development Intern (Back-End) — Veridia.io</strong></p>
+    <p>Sept 2024 – Oct 2024</p>
+  </div>
+  <ul>
+    <li>Engineered and launched RESTful APIs using Python (Flask), accelerating backend data handling and improving processing efficiency by 30%</li>
+    <li>Revamped MySQL database design and query logic, cutting response time by 25% and boosting scalability</li>
+    <li>Partnered with a team of 3+ developers to integrate Flask APIs with client-facing interfaces, ensuring uninterrupted data synchronisation</li>
+    <li>Strengthened backend system stability by conducting unit testing, debugging, and implementing performance tuning measures</li>
+  </ul>
+
+  <h2>Achievements</h2>
+  <ul>
+    <li>Selected for Amazon Machine Learning Summer School 2025: chosen among the top 1% nationwide for a 3-week intensive ML training program covering deep learning and model evaluation using Python</li>
+    <li>Solved 500+ LeetCode problems, ranked in the top 20% globally for algorithmic mastery</li>
+    <li>Achieved Specialist (1475) on Codeforces, ranked top 30% in India via regular rated contests</li>
+    <li>Attained 3-star (1456) rating on CodeChef through consistent participation in monthly contests</li>
+    <li>Served as a Teaching Assistant for the course Digital Logic and Design</li>
+  </ul>
+
+  <h2>Projects</h2>
+  <p class="proj-head">
+    <span>Pulse Sentinel — Real-time SMS Spam Detection</span>
+    <span><a href="https://annpurna2828.github.io/pulse-sentinel/">Live</a> &nbsp; <a href="https://github.com/annpurna2828/pulse-sentinel">GitHub</a></span>
+  </p>
+  <ul>
+    <li>Built an end-to-end real-time SMS spam and phishing classifier on the UCI SMS Spam Collection (5,572 labeled messages)</li>
+    <li>Trained TF-IDF (unigrams + bigrams, 8k features) + logistic regression with a stratified 80/20 split and class-balanced weights</li>
+    <li>Evaluated on a held-out test set: 98.6% accuracy, 96.5% precision, 92.6% recall, 94.5% F1, 0.991 ROC-AUC</li>
+    <li>Deployed live inference on GitHub Pages (same weights scored in-browser) plus an optional Flask scoring API</li>
+  </ul>
+
+  <p class="proj-head">
+    <span>Annapurna Devfolio — Personal Portfolio</span>
+    <span><a href="https://annpurna2828.github.io/annapurna-devfolio/">Live</a> &nbsp; <a href="https://github.com/annpurna2828/annapurna-devfolio">GitHub</a></span>
+  </p>
+  <ul>
+    <li>Built a responsive HTML, CSS, and JavaScript portfolio with typed hero roles, light/dark theme, and a contact flow</li>
+    <li>Shipped as the public homepage for 6 live product demos, with a downloadable CV and GitHub Pages deploy</li>
+  </ul>
+
+  <p class="proj-head">
+    <span>Orbit Kanban — Drag-and-Drop Task Board</span>
+    <span><a href="https://annpurna2828.github.io/orbit-kanban/">Live</a> &nbsp; <a href="https://github.com/annpurna2828/orbit-kanban">GitHub</a></span>
+  </p>
+  <ul>
+    <li>Developed a 4-column kanban board using the native HTML Drag and Drop API, with create/edit/delete and priority tags</li>
+    <li>Persisted board state in localStorage so the board works without login and survives reloads</li>
+  </ul>
+
+  <p class="proj-head">
+    <span>Lumen Journal — Markdown Notes with Live Preview</span>
+    <span><a href="https://annpurna2828.github.io/lumen-journal/">Live</a> &nbsp; <a href="https://github.com/annpurna2828/lumen-journal">GitHub</a></span>
+  </p>
+  <ul>
+    <li>Built a split-pane markdown editor with sidebar search, a custom parser, and live preview as the user types</li>
+    <li>Stored notes locally in the browser for offline use after the first load</li>
+  </ul>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <p><strong>Languages:</strong> Python, C, C++, JavaScript, TypeScript</p>
+    <p><strong>Frameworks:</strong> React.js, Node.js, Next.js, Express</p>
+    <p><strong>Databases:</strong> MySQL, PostgreSQL, MongoDB</p>
+    <p><strong>Backend:</strong> Flask, RESTful APIs, JWT Authentication, Clerk</p>
+    <p><strong>Developer Tools:</strong> Git, GitHub, Postman, AWS</p>
+    <p><strong>Machine Learning &amp; Data Science:</strong> Scikit-learn, Pandas, NumPy, EDA, Model Evaluation, Regression</p>
+    <p><strong>CS Fundamentals:</strong> Data Structures &amp; Algorithms, OOP, Operating Systems, DBMS, Computer Networks</p>
+  </div>
+</body>
+</html>
